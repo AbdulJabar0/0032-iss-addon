@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="addon_0032_iss"
+version="1.0.0"
+displayName="0032 ISS Addon"
+description="Adds a blood-themed strike spell to Iron's Spells 'n Spellbooks."
+
+[[dependencies.addon_0032_iss]]
+modId="irons_spellbooks"
+mandatory=true
+versionRange="[2.2.0,)"
+ordering="BEFORE"
+side="BOTH"
+
+[[dependencies.addon_0032_iss]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
